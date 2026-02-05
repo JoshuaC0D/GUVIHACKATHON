@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+torch
+torchaudio
+numpy
+scipy
+librosa
+gTTS
+datasets
+pydantic
+python-multipart
+soundfile
+scikit-learn
